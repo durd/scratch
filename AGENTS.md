@@ -47,11 +47,10 @@ These scripts change production network devices and delete backups.
   `python3 -m py_compile <script>` and `--help`, and say what you couldn't test.
 - Catalyst Center API responses vary between releases. Handle missing fields
   defensively (`.get()`), and note in a comment which release a workaround is for
-  if you know it. `cc_deploy_template.py` is tested against Catalyst Center
-  3.2.3; changes must keep working there.
+  if you know it.
 
 ## Commits
 
 Small, focused commits with an imperative summary line, e.g.
-"Make --save the default in cc_deploy_template". Update `README.md` in the same
+"Add --encrypt to f5_ucs_backup". Update `README.md` in the same
 commit when user-facing behavior changes.
